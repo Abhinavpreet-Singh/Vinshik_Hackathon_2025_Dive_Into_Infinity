@@ -79,8 +79,8 @@ const KPICard = ({ title, value, trend, trendUp, data, color }) => {
     },
     layout: {
       padding: {
-        left: 6,
-        right: 6,
+        left: 1,
+        right: 1,
         top: 0, 
         bottom: 0,
       },
